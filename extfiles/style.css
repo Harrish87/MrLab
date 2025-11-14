@@ -1,0 +1,715 @@
+@import url('https://fonts.googleapis.com/css2?family=Quintessential&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+
+* {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+        /* font-family: "Quintessential", serif;
+  font-weight: 400;
+  font-style: normal; */
+
+
+        font-family: "Josefin Sans", sans-serif;
+        font-optical-sizing: auto;
+      
+
+
+
+}
+
+#navbar {
+        position: sticky;
+        top: 0;
+        left: 0;
+        z-index: 100;
+        padding: .5rem 5rem;
+        box-shadow: 5px 5px 20px rgb(0, 0, 0, .5);
+        background: black;
+}
+
+
+
+#navbarSupportedContent a {
+        color: white;
+        border-bottom: 2px solid transparent;
+        transition: 1s;
+}
+
+#navbarSupportedContent a:hover {
+        border-bottom: 2px solid #f7c600;
+}
+
+.head {
+        position: relative;
+        text-align: center;
+}
+
+.overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height:900px;
+        display: flex;
+        flex-direction: column;
+        /* This will stack the items vertically */
+        align-items: center;
+        /* This will center them horizontally */
+        justify-content: center;
+        /* display: flex; */
+        /* centers content */
+        /* justify-content: center;
+        align-items: center; */
+        background: rgba(0, 0, 0, 0.4);
+        /* optional dark overlay */
+        z-index: 2;
+        transition: 1s;
+}
+.head2
+{
+        display: none;
+}
+
+.content {
+        color: rgb(255, 255, 255);
+        /* makes text visible */
+        font-size: 6rem;
+        font-weight: bold;
+        z-index: 3;
+
+        -webkit-animation: slide-in-blurred-left 2s cubic-bezier(0.230, 1.000, 0.320, 1.000) both;
+        animation: slide-in-blurred-left 2s cubic-bezier(0.230, 1.000, 0.320, 1.000) both;
+
+
+
+}
+
+
+.btn-wrapper {
+        text-align: center;
+        margin-top: 20px;
+}
+
+.btn-custom {
+        background: #ffaa3c;
+        color: #fff;
+        padding: 12px 30px;
+        font-size: 1.2rem;
+        font-weight: 600;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: 0.3s ease;
+        box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+        display: inline-block;
+
+
+        -webkit-animation: shake-lr 1s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+        animation: shake-lr 1s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+
+}
+
+.btn-custom:hover {
+        background: #ff9100;
+        transform: translateY(-3px);
+        box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+.carousel-item {
+        height: 900px;
+        width: 100%;
+        position: fixed;
+
+}
+
+
+.first {
+        background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(2, 2, 2, 0.4));
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-size: cover;
+}
+
+.first .head {
+        font-size: 5rem;
+        color: rgb(255, 200, 0);
+        text-shadow: 0px 1px 1px white,
+                0px 2px 2px white,
+                0px 3px 3px white;
+
+        /* -webkit-animation: slide-in-blurred-left 3s cubic-bezier(0.230, 1.000, 0.320, 1.000) both; */
+        animation: slide-in-blurred-left 3s cubic-bezier(0.230, 1.000, 0.320, 1.000) both;
+        animation-timeline: view();
+}
+
+.count {
+        width: 100%;
+        height: 200px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        align-items: center;
+        /* background-color: lightgrey;
+      
+}
+
+
+
+
+
+
+.countercontainer {
+        /* -webkit-animation: slide-in-blurred-bottom 2s cubic-bezier(0.230, 1.000, 0.320, 1.000) both; */
+        animation: slide-in-blurred-bottom 2s cubic-bezier(0.230, 1.000, 0.320, 1.000) both;
+        animation-timeline: view();
+}
+
+.card {
+        /* width:100%;
+    height:500px; */
+        background: #e5e5e5, i !important;
+        border: none;
+        /* overflow: hidden; */
+        justify-content: center;
+        align-items: center;
+        justify-items: center;
+        margin: 20px 60px;
+        transition: 1s;
+}
+
+.count .num {
+        font-size: 35px;
+}
+
+/* Hover*/
+.overlay:hover {
+        background: rgba(0, 0, 0, 0.5);
+}
+
+.grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 50vh 50vh;
+        height: 100vh;
+        margin-top: 50px;
+}
+
+.grid-item {
+        position: relative;
+        overflow: hidden;
+}
+
+.grid-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(70%);
+        transition: 0.5s;
+}
+
+.grid-item:hover img {
+        filter: brightness(100%);
+        transform: scale(1.05);
+}
+
+.grid-item h2 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: #ffffff;
+        font-size: 2rem;
+        font-weight: bold;
+        text-align: center;
+}
+
+/* Footer */
+/* Footer Styling */
+.footer {
+        background: #ffffff;
+        color: #000000;
+        padding: 2rem 1rem 0;
+        /* font-family: Arial, sans-serif; */
+        margin-top: 20px;
+        border-top: 2px solid #f9c22e;
+}
+
+.footer-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+        max-width: 1200px;
+        margin: auto;
+        gap: 2rem;
+}
+
+.footer-section {
+        flex: 1;
+        min-width: 200px;
+}
+
+.footer-logo {
+        width: 180px;
+        margin-bottom: 1rem;
+}
+
+.social-icons a {
+        margin-right: 10px;
+        color: #f9c22e;
+        font-size: 1.5rem;
+        transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+        color: #000000;
+}
+
+.links h3,
+.address h3 {
+        color: #f9c22e;
+        margin-bottom: 0.8rem;
+}
+
+.links ul {
+        list-style: none;
+        padding: 0;
+}
+
+.links ul li {
+        margin-bottom: 0.5rem;
+}
+
+.links ul li a {
+        text-decoration: none;
+        color: #000000;
+        transition: color 0.3s ease;
+}
+
+.links ul li a:hover {
+        color: #f9c22e;
+}
+
+.address p {
+        margin: 0.3rem 0;
+}
+
+.address a {
+        color: #f9c22e;
+        text-decoration: none;
+}
+
+.address a:hover {
+        text-decoration: underline;
+}
+
+/* Copyright */
+.copyright {
+        border-top: 1px solid #f9c22e;
+        text-align: center;
+        padding: 1rem 0;
+        margin-top: 2rem;
+        font-size: 0.9rem;
+        color: #000000;
+}
+/* Media Query */
+
+/* @media(min-width:1000px){
+        .carousel-item {
+        height: 900px;
+        width:100%;
+        }
+        .overlay{
+                width:100%;
+                height:500px;
+        }
+
+} */
+@media(max-width:700px){
+       .head2
+{
+    background: linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.4)),url(/New\ folder/1.jpg);
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+    width:100%;
+min-height: 250px;
+height: 50vh;
+    color: white;
+        margin-top: 0;
+        margin-bottom: 0;
+        padding-top: 20px;
+        padding-bottom: 20px;   
+         display: flex;
+    justify-content: center;
+    
+}
+.head2con
+{
+          -webkit-animation: slide-in-blurred-left 2s cubic-bezier(0.230, 1.000, 0.320, 1.000) both;
+        animation: slide-in-blurred-left 2s cubic-bezier(0.230, 1.000, 0.320, 1.000) both;
+}
+.head
+{
+        display: none;
+}
+.maincarousel
+{
+        display: none;
+}
+.btn-custom 
+{
+         font-size: 1rem;
+        font-weight: 400;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+
+        -webkit-animation: shake-lr 1s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+        animation: shake-lr 1s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+}
+}
+
+ 
+/* Animation */
+
+@-webkit-keyframes slide-in-blurred-left {
+        0% {
+                -webkit-transform: translateX(-1000px) scaleX(2.5) scaleY(0.2);
+                transform: translateX(-1000px) scaleX(2.5) scaleY(0.2);
+                -webkit-transform-origin: 100% 50%;
+                transform-origin: 100% 50%;
+                -webkit-filter: blur(40px);
+                filter: blur(40px);
+                opacity: 0;
+        }
+
+        100% {
+                -webkit-transform: translateX(0) scaleY(1) scaleX(1);
+                transform: translateX(0) scaleY(1) scaleX(1);
+                -webkit-transform-origin: 50% 50%;
+                transform-origin: 50% 50%;
+                -webkit-filter: blur(0);
+                filter: blur(0);
+                opacity: 1;
+        }
+}
+
+@keyframes slide-in-blurred-left {
+        0% {
+                -webkit-transform: translateX(-1000px) scaleX(2.5) scaleY(0.2);
+                transform: translateX(-1000px) scaleX(2.5) scaleY(0.2);
+                -webkit-transform-origin: 100% 50%;
+                transform-origin: 100% 50%;
+                -webkit-filter: blur(40px);
+                filter: blur(40px);
+                opacity: 0;
+        }
+
+        100% {
+                -webkit-transform: translateX(0) scaleY(1) scaleX(1);
+                transform: translateX(0) scaleY(1) scaleX(1);
+                -webkit-transform-origin: 50% 50%;
+                transform-origin: 50% 50%;
+                -webkit-filter: blur(0);
+                filter: blur(0);
+                opacity: 1;
+        }
+}
+
+@-webkit-keyframes bounce-top {
+        0% {
+                -webkit-transform: translateY(-45px);
+                transform: translateY(-45px);
+                -webkit-animation-timing-function: ease-in;
+                animation-timing-function: ease-in;
+                opacity: 1;
+        }
+
+        24% {
+                opacity: 1;
+        }
+
+        40% {
+                -webkit-transform: translateY(-24px);
+                transform: translateY(-24px);
+                -webkit-animation-timing-function: ease-in;
+                animation-timing-function: ease-in;
+        }
+
+        65% {
+                -webkit-transform: translateY(-12px);
+                transform: translateY(-12px);
+                -webkit-animation-timing-function: ease-in;
+                animation-timing-function: ease-in;
+        }
+
+        82% {
+                -webkit-transform: translateY(-6px);
+                transform: translateY(-6px);
+                -webkit-animation-timing-function: ease-in;
+                animation-timing-function: ease-in;
+        }
+
+        93% {
+                -webkit-transform: translateY(-4px);
+                transform: translateY(-4px);
+                -webkit-animation-timing-function: ease-in;
+                animation-timing-function: ease-in;
+        }
+
+        25%,
+        55%,
+        75%,
+        87% {
+                -webkit-transform: translateY(0px);
+                transform: translateY(0px);
+                -webkit-animation-timing-function: ease-out;
+                animation-timing-function: ease-out;
+        }
+
+        100% {
+                -webkit-transform: translateY(0px);
+                transform: translateY(0px);
+                -webkit-animation-timing-function: ease-out;
+                animation-timing-function: ease-out;
+                opacity: 1;
+        }
+}
+
+@-webkit-keyframes slide-in-blurred-left {
+        0% {
+                -webkit-transform: translateX(-1000px) scaleX(2.5) scaleY(0.2);
+                transform: translateX(-1000px) scaleX(2.5) scaleY(0.2);
+                -webkit-transform-origin: 100% 50%;
+                transform-origin: 100% 50%;
+                -webkit-filter: blur(40px);
+                filter: blur(40px);
+                opacity: 0;
+        }
+
+        100% {
+                -webkit-transform: translateX(0) scaleY(1) scaleX(1);
+                transform: translateX(0) scaleY(1) scaleX(1);
+                -webkit-transform-origin: 50% 50%;
+                transform-origin: 50% 50%;
+                -webkit-filter: blur(0);
+                filter: blur(0);
+                opacity: 1;
+        }
+}
+
+@keyframes slide-in-blurred-left {
+        0% {
+                -webkit-transform: translateX(-1000px) scaleX(2.5) scaleY(0.2);
+                transform: translateX(-1000px) scaleX(2.5) scaleY(0.2);
+                -webkit-transform-origin: 100% 50%;
+                transform-origin: 100% 50%;
+                -webkit-filter: blur(40px);
+                filter: blur(40px);
+                opacity: 0;
+        }
+
+        100% {
+                -webkit-transform: translateX(0) scaleY(1) scaleX(1);
+                transform: translateX(0) scaleY(1) scaleX(1);
+                -webkit-transform-origin: 50% 50%;
+                transform-origin: 50% 50%;
+                -webkit-filter: blur(0);
+                filter: blur(0);
+                opacity: 1;
+        }
+}
+
+@-webkit-keyframes slide-in-blurred-bottom {
+        0% {
+                -webkit-transform: translateY(1000px) scaleY(2.5) scaleX(0.2);
+                transform: translateY(1000px) scaleY(2.5) scaleX(0.2);
+                -webkit-transform-origin: 50% 100%;
+                transform-origin: 50% 100%;
+                -webkit-filter: blur(40px);
+                filter: blur(40px);
+                opacity: 0;
+        }
+
+        30% {
+                -webkit-transform: translateY(0) scaleY(1) scaleX(1);
+                transform: translateY(0) scaleY(1) scaleX(1);
+                -webkit-transform-origin: 50% 50%;
+                transform-origin: 50% 50%;
+                -webkit-filter: blur(0);
+                filter: blur(0);
+                opacity: 1;
+        }
+}
+
+@keyframes slide-in-blurred-bottom {
+        0% {
+                -webkit-transform: translateY(1000px) scaleY(2.5) scaleX(0.2);
+                transform: translateY(1000px) scaleY(2.5) scaleX(0.2);
+                -webkit-transform-origin: 50% 100%;
+                transform-origin: 50% 100%;
+                -webkit-filter: blur(40px);
+                filter: blur(40px);
+                opacity: 0;
+        }
+
+        30% {
+                -webkit-transform: translateY(0) scaleY(1) scaleX(1);
+                transform: translateY(0) scaleY(1) scaleX(1);
+                -webkit-transform-origin: 50% 50%;
+                transform-origin: 50% 50%;
+                -webkit-filter: blur(0);
+                filter: blur(0);
+                opacity: 1;
+        }
+}
+
+
+/* ----------------------------------------------
+ * Generated by Animista on 2025-9-21 18:25:25
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation wobble-hor-bottom
+ * ----------------------------------------
+ */
+@-webkit-keyframes wobble-hor-bottom {
+
+        0%,
+        100% {
+                -webkit-transform: translateX(0%);
+                transform: translateX(0%);
+                -webkit-transform-origin: 50% 50%;
+                transform-origin: 50% 50%;
+        }
+
+        15% {
+                -webkit-transform: translateX(-30px) rotate(-6deg);
+                transform: translateX(-30px) rotate(-6deg);
+        }
+
+        30% {
+                -webkit-transform: translateX(15px) rotate(6deg);
+                transform: translateX(15px) rotate(6deg);
+        }
+
+        45% {
+                -webkit-transform: translateX(-15px) rotate(-3.6deg);
+                transform: translateX(-15px) rotate(-3.6deg);
+        }
+
+        60% {
+                -webkit-transform: translateX(9px) rotate(2.4deg);
+                transform: translateX(9px) rotate(2.4deg);
+        }
+
+        75% {
+                -webkit-transform: translateX(-6px) rotate(-1.2deg);
+                transform: translateX(-6px) rotate(-1.2deg);
+        }
+}
+
+/* ----------------------------------------------
+ * Generated by Animista on 2025-9-21 18:29:8
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation shake-lr
+ * ----------------------------------------
+ */
+@-webkit-keyframes shake-lr {
+
+        0%,
+        100% {
+                -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+                -webkit-transform-origin: 50% 50%;
+                transform-origin: 50% 50%;
+        }
+
+        10% {
+                -webkit-transform: rotate(8deg);
+                transform: rotate(8deg);
+        }
+
+        20%,
+        40%,
+        60% {
+                -webkit-transform: rotate(-10deg);
+                transform: rotate(-10deg);
+        }
+
+        30%,
+        50%,
+        70% {
+                -webkit-transform: rotate(10deg);
+                transform: rotate(10deg);
+        }
+
+        80% {
+                -webkit-transform: rotate(-8deg);
+                transform: rotate(-8deg);
+        }
+
+        90% {
+                -webkit-transform: rotate(8deg);
+                transform: rotate(8deg);
+        }
+}
+
+@keyframes shake-lr {
+
+        0%,
+        100% {
+                -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+                -webkit-transform-origin: 50% 50%;
+                transform-origin: 50% 50%;
+        }
+
+        10% {
+                -webkit-transform: rotate(8deg);
+                transform: rotate(8deg);
+        }
+
+        20%,
+        40%,
+        60% {
+                -webkit-transform: rotate(-10deg);
+                transform: rotate(-10deg);
+        }
+
+        30%,
+        50%,
+        70% {
+                -webkit-transform: rotate(10deg);
+                transform: rotate(10deg);
+        }
+
+        80% {
+                -webkit-transform: rotate(-8deg);
+                transform: rotate(-8deg);
+        }
+
+        90% {
+                -webkit-transform: rotate(8deg);
+                transform: rotate(8deg);
+        }
+}
